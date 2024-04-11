@@ -25,12 +25,19 @@ public class TacheApplication extends Application {
 
     private final Set<String> lesCategories = new HashSet<String>();
 
+    public int cpt_taches = 0;
+    public int cpt_urgents = 0;
+
     @Override public void onCreate() {
         super.onCreate();
+
         try {
+            this.cpt_taches=0;
             initTaches();
             for (int i = 0 ; i < lesTaches.size(); i++) {
                 Log.i("info",lesTaches.get(i).toString());
+                if(lesTaches.get(i).getStatus().equals(Status.AFAIRE)) this.cpt_taches++;;
+                if(lesTaches.get(i).getPriorite().equals(Priorite.HAUTE)) this.cpt_urgents++;
             }
         } catch (JSONException e) {
             Log.e(LOG_TAG, "Erreur de lecture du fichier des taches...");
