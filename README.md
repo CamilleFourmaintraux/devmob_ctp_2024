@@ -85,7 +85,7 @@ git push --tag # peut être éventuellement différé en fin de tp
 
 # Questions
 
-Le modèle de tâches (classe `Tache`) est fourni ainsi que la classe `TacheApplication` qui, notamment, extrait les informations depuis le fichier de ressources json `res/raw/des_taches` contenant un jeu d'exemples de tâches. Jetez un oeil à cette classe: elle contient en particulier les méthodes `getTaches` et `getCategories`. 
+Le modèle de tâches (classe `Tache`) est fourni ainsi que la classe `TacheApplication` qui, notamment, extrait les informations depuis le fichier de ressources json `res/raw/des_taches` contenant un jeu d'exemples de tâches. Jetez un oeil à ces deux classes. La classe `TacheApplication` contient en particulier les méthodes `getTaches` et `getCategories`. 
 
 ## Q1 - Affichage dans le Logcat
 Avant tout, vérifier que les informations sont bien extraites du fichier
