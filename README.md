@@ -34,7 +34,7 @@ L'application finale sera composée de deux activités:
 
 Commencez par `fork` ce dépôt. **Assurez-vous qu'il est privé** (sinon, sur la page de votre fork sur gitlab, allez dans `Settings` --> `General` --> `Visibility, project features, permissions` --> `expand` --> `Project visibility` --> sélectionner `Private`).
 
-Ce dépôt qui contient:
+Ce dépôt contient:
 
 - ce sujet de contrôle TP
 - l'ensemble des sources et ressources dont vous aurez besoin pour ce contrôle.
@@ -53,10 +53,9 @@ exécutée depuis le volet 'Terminal' installe une version complète du programm
 
 ## Restitution
 
-Ajoutez votre enseignant comme **développeur** sur votre dépôt gitlab (que vous venez juste de fork)
+### Ajoutez votre enseignant comme **développeur** sur votre dépôt gitlab (que vous venez juste de fork)
 
-
-Après chaque question (votre projet doit compiler et être fonctionnel), vous enregistrerez l'état de votre projet.
+Vous enregistrerez l'état de votre projet après chaque question (votre projet doit compiler et être fonctionnel).
 
 ## Rappel des commandes:
 
