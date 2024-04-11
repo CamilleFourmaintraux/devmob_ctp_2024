@@ -6,4 +6,31 @@
     android:layout_height="match_parent"
     tools:context=".MainActivity">
 
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Super Tâches"
+            android:textSize="48sp" />
+
+        <Button
+            android:id="@+id/btn_mestaches"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mes tâches" />
+
+        <Button
+            android:id="@+id/btn_quitter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Quitter" />
+
+    </LinearLayout>
+
 </androidx.constraintlayout.widget.ConstraintLayout>
