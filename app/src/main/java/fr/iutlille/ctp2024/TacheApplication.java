@@ -29,6 +29,9 @@ public class TacheApplication extends Application {
         super.onCreate();
         try {
             initTaches();
+            for (int i = 0 ; i < lesTaches.size(); i++) {
+                Log.i("info",lesTaches.get(i).toString());
+            }
         } catch (JSONException e) {
             Log.e(LOG_TAG, "Erreur de lecture du fichier des taches...");
             e.printStackTrace();
