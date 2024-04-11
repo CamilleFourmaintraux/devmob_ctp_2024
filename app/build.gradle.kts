@@ -16,6 +16,11 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
+    buildFeatures {
+        viewBinding = true // génération des ViewBindings, Android Studio v4
+    }
+
+
     buildTypes {
         release {
             isMinifyEnabled = false
